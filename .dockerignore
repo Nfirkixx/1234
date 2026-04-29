@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Виртуальные окружения 
+env/
+venv/
+ENV/
+.venv
+myvenv/
+
+# IDE
+.vscode/
+.idea/
+
+# Данные 
+data/
+*.csv
+*.tsv
+
+# Модели 
+models/
+*.bin
+*.safetensors
+*.pt
+
+# Git и документация
+.git/
+.gitignore
+.dockerignore
+README.md
+docs/
+
+# Логи
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
